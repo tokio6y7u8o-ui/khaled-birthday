@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Khaled ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #160c10;
+      --paper: #fbf3e6;
+      --ink: #2c1b18;
+      --accent: #b8334a;
+      --gold: #d8b26e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: radial-gradient(circle at top, #2c141d, var(--bg));
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .box {
+      width: 100%;
+      max-width: 520px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(216,178,110,0.3);
+      border-radius: 24px;
+      padding: 28px 22px;
+      backdrop-filter: blur(10px);
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    }
+    .seal {
+      width: 78px; height: 78px; margin: 0 auto 16px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #e04863, var(--accent));
+      border: 3px solid var(--gold);
+      display: grid; place-items: center;
+      font-size: 32px;
+      box-shadow: 0 8px 24px rgba(184,51,74,0.5);
+    }
+    h1 { font-size: 24px; margin-bottom: 8px; color: #ffe9d6; }
+    p.sub { font-size: 14px; color: #e5cfd4; margin-bottom: 18px; }
+    input {
+      width: 100%; padding: 13px 16px; border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(0,0,0,0.35); color: #fff;
+      font-size: 16px; text-align: center; margin-bottom: 12px; outline: none;
+    }
+    button {
+      width: 100%; padding: 13px; border: none; border-radius: 14px;
+      background: linear-gradient(135deg, #d63c58, #9c2238);
+      color: #fff; font-weight: 700; font-size: 16px; cursor: pointer;
+    }
+    .err { color: #ff9aa9; font-size: 13px; margin-top: 8px; min-height: 20px; }
+
+    #gift { display: none; text-align: right; }
+    .letter {
+      background: var(--paper); color: var(--ink);
+      border-radius: 18px; padding: 24px 20px;
+      font-family: 'Amiri', serif; font-size: 20px; line-height: 1.9;
+      box-shadow: inset 0 0 0 2px rgba(216,178,110,0.45);
+      margin-bottom: 18px; white-space: pre-line;
+    }
+    .letter .en {
+      font-family: 'Cairo', sans-serif; font-weight: 700;
+      text-align: center; direction: ltr; color: var(--accent); margin-bottom: 10px;
+    }
+    .audio-btn {
+      background: rgba(216,178,110,0.18);
+      border: 1px solid var(--gold); color: #ffe9d6;
+      margin-bottom: 18px; font-size: 14px;
+    }
+    .gallery {
+      background: rgba(0,0,0,0.28); border-radius: 18px; padding: 14px;
+      margin-bottom: 18px; text-align: center;
+    }
+    .gallery img {
+      width: 100%; max-height: 320px; object-fit: cover;
+      border-radius: 14px; margin-bottom: 10px;
+    }
+    .nav { display: flex; gap: 10px; }
+    .nav button { padding: 9px; font-size: 14px; }
+    .counter {
+      background: rgba(255,255,255,0.07); border-radius: 18px; padding: 16px;
+      text-align: center;
+    }
+    .counter .date { color: var(--gold); font-weight: 700; margin-bottom: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .cell { background: rgba(0,0,0,0.35); border-radius: 12px; padding: 10px 4px; }
+    .cell b { display: block; font-size: 20px; color: #fff; }
+    .cell span { font-size: 12px; color: #d8c3c8; }
+  </style>
+</head>
+<body>
+
+  <div class="box" id="lock">
+    <div class="seal">❤️</div>
+    <h1>ظرف خاص لخالد</h1>
+    <p class="sub">اكتب كلمة السر لفتح الرسالة</p>
+    <input type="text" id="pass" placeholder="كلمة السر..." autocomplete="off" />
+    <button onclick="unlock()">فتح الظرف</button>
+    <div class="err" id="err"></div>
+  </div>
+
+  <div class="box" id="gift">
+    <button class="audio-btn" id="musicBtn" onclick="toggleMusic()">▶ تشغيل الأغنية</button>
+    <audio id="song" src="song.mp3" loop></audio>
+
+    <div class="letter">
+      <div class="en">Happy Birthday Khaled ❤️</div>
+كل عام وإنت بخير، وإن شاء الله تكون سنتك الجديدة مليانة فرح وراحة وتحقيق لكلشي تتمناه.
+
+أريد بهاليوم أگلك إنك شخص مهم بحياتي، ووجودك يعنيلي هواية. وأريد أشكرك على كلشي تقدمه إلي، على اهتمامك، ووقفتك وياي، وعلى كل مرة تحاول تفرحني أو تخلي يومي أحلى.
+
+يمكن مرات ما أعرف أعبّر بالشكل الكافي، بس صدگ أقدّر كل تفاصيلك وكل شي تسويه إلي، وما أعتبره شي عادي أو مفروغ منه.
+
+أتمنى أشوفك دائماً مرتاح ومبسوط، وتبقى أيامك حلوة مثل ما تستحق.
+
+شكراً لأنك خالد، وشكراً على كل شي حلو تقدمه إلي.
+
+كل عام وإنت بخير ❤️
+
+گلوب
+    </div>
+
+    <div class="gallery">
+      <img id="photo" src="1.png" alt="Memory" onerror="this.style.display='none'" />
+      <div class="nav">
+        <button onclick="prevPhoto()">السابقة</button>
+        <button onclick="nextPhoto()">التالية</button>
+      </div>
+    </div>
+
+    <div class="counter">
+      <div class="date">2 نوفمبر 2026</div>
+      <div class="grid">
+        <div class="cell"><b id="d">0</b><span>أيام</span></div>
+        <div class="cell"><b id="h">0</b><span>ساعات</span></div>
+        <div class="cell"><b id="m">0</b><span>دقائق</span></div>
+        <div class="cell"><b id="s">0</b><span>ثواني</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const SECRET = "صدفة";
+    const TARGET_DATE = new Date("2026-11-02T00:00:00").getTime();
+    const PHOTOS = ["1.png", "2.png", "3.png", "4.png", "5.png"];
+    let idx = 0;
+
+    function unlock() {
+      const val = document.getElementById("pass").value.trim();
+      if (val === SECRET) {
+        document.getElementById("lock").style.display = "none";
+        document.getElementById("gift").style.display = "block";
+        toggleMusic(true);
+      } else {
+        document.getElementById("err").textContent = "كلمة السر غلط، جرّبي مرة ثانية";
+      }
+    }
+
+    function toggleMusic(forcePlay = false) {
+      const audio = document.getElementById("song");
+      const btn = document.getElementById("musicBtn");
+      if (forcePlay || audio.paused) {
+        audio.play().then(() => { btn.textContent = "⏸ إيقاف الأغنية"; }).catch(() => {});
+      } else {
+        audio.pause();
+        btn.textContent = "▶ تشغيل الأغنية";
+      }
+    }
+
+    function renderPhoto() {
+      const img = document.getElementById("photo");
+      img.style.display = "block";
+      img.src = PHOTOS[idx];
+    }
+    function nextPhoto() { idx = (idx + 1) % PHOTOS.length; renderPhoto(); }
+    function prevPhoto() { idx = (idx - 1 + PHOTOS.length) % PHOTOS.length; renderPhoto(); }
+
+    function updateCounter() {
+      const diff = Math.abs(Date.now() - TARGET_DATE);
+      document.getElementById("d").textContent = Math.floor(diff / 86400000);
+      document.getElementById("h").textContent = Math.floor((diff / 3600000) % 24);
+      document.getElementById("m").textContent = Math.floor((diff / 60000) % 60);
+      document.getElementById("s").textContent = Math.floor((diff / 1000) % 60);
+    }
+    setInterval(updateCounter, 1000);
+    updateCounter();
+  </script>
+</body>
+</html>
